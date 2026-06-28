@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pro-volume-profile"
+version = "0.1.0"
+authors = [
+  { name="Hemantha Kumar", email="hkkrayavo@gmail.com" },
+]
+description = "A professional, high-performance volume profile and market profile engine in Python"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "sortedcontainers>=2.4.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/hkkvo/pro_volume_profile"
+"Bug Tracker" = "https://github.com/hkkvo/pro_volume_profile/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["volume_profile*"]
